@@ -23,7 +23,7 @@ optdepends=(
   'xdg-utils: open downloads and desktop links'
 )
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('8e7bdcac009e85f0eca55dbfd315c8586b6c1a9fce85bb4567be6d9b2e42718f')
 
 package() {
   cd "Brasa-$pkgver"
