@@ -1,0 +1,18 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Brasa
+GenericName=Navegador Web
+Comment=Navegador leve para Linux com abas temporárias e controle de memória
+Exec=brasa %U
+Icon=brasa
+Terminal=false
+StartupNotify=true
+StartupWMClass=brasa
+Categories=Network;WebBrowser;
+MimeType=x-scheme-handler/http;x-scheme-handler/https;
+Actions=temporary;
+
+[Desktop Action temporary]
+Name=Nova aba temporária
+Exec=brasa --temporaria
