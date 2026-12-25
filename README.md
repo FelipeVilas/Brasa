@@ -2,7 +2,7 @@
   <img src="assets/brasa.svg" alt="Brasa logo" width="84" height="84">
 </p>
 
-<h1 align="center">Brasa Web</h1>
+<h1 align="center">Brasa</h1>
 
 <p align="center">
   A lightweight, privacy-focused Linux web browser built with <strong>PySide6</strong> and <strong>Qt WebEngine</strong>.
@@ -63,8 +63,8 @@ Brasa is a desktop browser for Linux designed around low memory usage, Wayland-f
 ## Quick Start
 
 ```bash
-git clone https://github.com/FelipeVilas/Brasa-Web.git
-cd Brasa-Web
+git clone https://github.com/FelipeVilas/Brasa.git
+cd Brasa
 ```
 
 If `PySide6` is not installed system-wide, create a local virtual environment (the `./brasa` launcher detects `.venv` automatically):
