@@ -60,7 +60,29 @@ Brasa is a desktop browser for Linux designed around low memory usage, Wayland-f
 - **OpenSSL (`libcrypto`)** — included on standard Linux distributions
 - **Optional:** `libsecret` + PyGObject (`gi.repository.Secret`) for system keyring integration (falls back to master password if unavailable)
 
-## Quick Start
+## Installation
+
+### Fedora / Nobara (DNF)
+
+Install the RPM package directly from [GitHub Releases](https://github.com/FelipeVilas/Brasa/releases):
+
+```bash
+sudo dnf install https://github.com/FelipeVilas/Brasa/releases/download/v0.1.0/brasa-0.1.0-1.noarch.rpm
+```
+
+An RPM spec file ([`packaging/brasa.spec`](packaging/brasa.spec)) and COPR build recipe ([`.copr/Makefile`](.copr/Makefile)) are also included for building locally with `rpmbuild` or publishing via Fedora COPR.
+
+### Arch Linux (PKGBUILD)
+
+Build and install locally using the included [`packaging/PKGBUILD`](packaging/PKGBUILD):
+
+```bash
+git clone https://github.com/FelipeVilas/Brasa.git
+cd Brasa/packaging
+makepkg -si
+```
+
+### From Source
 
 ```bash
 git clone https://github.com/FelipeVilas/Brasa.git
@@ -144,6 +166,7 @@ To uninstall the desktop entry and icon:
 ├── home.py               # Native Qt start page
 ├── design.py             # Palette, themes, and inline SVG icon renderer
 ├── assets/               # Application icon and start page artwork
+├── packaging/            # RPM spec (Fedora/COPR) and Arch PKGBUILD
 ├── tests/                # Unit and end-to-end test suite
 ├── brasa                 # Launcher script
 ├── brasa.desktop         # Freedesktop desktop entry
